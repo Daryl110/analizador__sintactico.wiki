@@ -1,4 +1,73 @@
 BNF's del analizador sintáctico
+- código completo:<br>
+<code>
+statement::=(assignment_statement';'
+|arrow_function_statement';'
+|arrow_function_statement';'
+|function_statement';'
+|for_statement';'
+|until_statement';'
+|if_statement';'
+|incremental_decremental_operator_statement';'
+|invoke_function_statement';' | (assignment_statement';'
+|arrow_function_statement';'
+|arrow_function_statement';'
+|function_statement';'
+|for_statement';'
+|until_statement';'
+|if_statement';'
+|incremental_decremental_operator_statement';'
+|invoke_function_statement';') statement)
+</code><br>
+<code>
+switch_statement::='switch' '('(logical_expression|expression)')' '{'case_statement ('default'':' (statement)? (('break'|'return'(expression)?)';')?)'}'
+case_statement::=('case' (logical_expression|expression) ':' | 'case' logical_expression ':' case_statement) (statement)? (('break'|'return'(expression)?)';')?
+while_statement::='while' '('logical_expression')' '{' ((statement)?(('break'|'return'(expression)?)';')?) '}'
+foreach_statement::='foreach''('datatype identifier':'identifier')''{' ((statement)?(('break'|'return'(expression)?)';')?) '}'
+arrow_function_statement::= '('(parameters)?')''->''{'((statement)('return'(expression)?';')?)'}'
+for_statement::= 'for''(''number' identifier';'logical_expression';'identifier incremental_decremental_operator_statement')''{'((statement)?(('break'|'return'(expression)?)';')?)'}'
+until_statement::= 'until''('logical_expression')''{'((statement)?(('break'|'return'(expression)?)';')?)'}'
+if_statement::= 'if''('logical_expression')''{'((statement)?(('break'|'return'(expression)?)';')?)'}' (else_statement)?
+else_statement::='else'(if_statement|'{'((statement)?(('break'|'return'(expression)?)';')?)'}')
+incremental_decremental_operator_statement::= identifier ('++'|'--'|'**')
+function_statement::= 'function' return_type identifier'('parameters')''{'((statement)?('return'(expression)?';')?)'}'
+invoke_function_statement::=identifier'('identifiers')'
+</code><br>
+<code>
+assignment_statement::= simple_assignment|sum_assignment|others_assignment
+simple_assignment::=datatype? identifier('=' (expression|array_value|invoke_function_statement))?';'
+sum_assignment::=identifier '+=' (numeric_expression |character_expression|string_complement)
+others_assignment::=identifier ('-='|'*='|'/='|'%=') (numeric_expression)
+</code><br>
+<code>
+expression::=numeric_expression|string_complement|logical_expression|relational_expression|'('expression')'|character_expression|array_value_assignament
+logical_expression ::= (("!")?  (relational_expression|"true" | "false")) | (("!")?  (relational_expression|"true" | "false") ("&&" | "||")) (logical_expression|'('logical_expression ')') |'('logical_expression ')'
+relational_expression::= ( expression( ">" | "<" | ">=" | "<=" | "==" | "!=" ) expression)
+numeric_expression ::= (((( numeric_value( "+"| "-"| "*" | "/" | "%" | "^" ) numeric_expression )|numeric_value)|(( numeric_value( "+"| "-"| "*" | "/" | "%" | "^" ) numeric_value)|numeric_value))|'('numeric_expression')' numeric_expression?  )
+character_expression::=char_value
+</code><br>
+<code>
+char_value::=(identifier|char)
+numeric_value::=(identifier|number)
+string_value::=(identifier|string_complement)
+array_value::= (expression | array_value','expression)
+array_value_assignament::= '['array_value']'
+string_complement::= ( (string|identifier)(( "+" ) (string|identifier))?) | ( (string|identifier)(( "+" ) (string|identifier))?)string_complement
+</code><br>
+<code>
+char::= "'"'\'?."'"
+identifiers::= expression| expression',' identifiers
+identifier::= (word('_')?|word('_')?(digits|word))(identifier)?
+number::= ('+'|'-')? digits('.'digits)?
+word::= ([a-z]|[A-Z])|([a-z]|[A-Z]) word
+digits::= (digit|digits digit)
+digit::= [0-9]
+string::= ('"'[^"]*'"'|"'"[^']*"'")
+parameters::= (datatype identifier| parameters',' datatype identifier)
+return_type::= ('void'|datatype)
+datatype::= ('number'|'string'|'char'|'boolean'|'any')
+</code><br>
+
 # BNF's Básicos
 1. **Tipo de dato**<br>
 - BNF Gráfico<br>
