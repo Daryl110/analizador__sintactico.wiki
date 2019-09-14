@@ -42,7 +42,7 @@ others_assignment::=identifier ('-='|'*='|'/='|'%=') (numeric_expression)
 <code>
 expression::=numeric_expression|string_complement|logical_expression|relational_expression|'('expression')'|character_expression|array_value_assignament
 logical_expression ::= (("!")?  (relational_expression|"true" | "false")) | (("!")?  (relational_expression|"true" | "false") ("&&" | "||")) (logical_expression|'('logical_expression ')') |'('logical_expression ')'
-relational_expression::= ( expression( ">" | "<" | ">=" | "<=" | "==" | "!=" ) expression)
+relational_expression::= ( expression( ">" | "<" | "<=" | ">=" | "==" | "!=" ) expression)
 numeric_expression ::= (((( numeric_value( "+"| "-"| "*" | "/" | "%" | "^" ) numeric_expression )|numeric_value)|(( numeric_value( "+"| "-"| "*" | "/" | "%" | "^" ) numeric_value)|numeric_value))|'('numeric_expression')' numeric_expression?  )
 character_expression::=char_value
 </code><br>
@@ -66,6 +66,26 @@ string::= ('"'[^"]*'"'|"'"[^']*"'")
 parameters::= (datatype identifier| parameters',' datatype identifier)
 return_type::= ('void'|datatype)
 datatype::= ('number'|'string'|'char'|'boolean'|'any')
+</code><br><code>
+array_func_pow::= (identifier|'('array_value_assignament')')'.''pow''('numeric_expression')'';'
+array_func_sum::= (identifier|'('array_value_assignament')')'.''sum''('')'';'
+array_func_subtract::= (identifier|'('array_value_assignament')')'.''subtract''('')'';'
+array_func_proliferation::= (identifier|'('array_value_assignament')')'.''poliferation''('numeric_expression')'';'
+array_func_search::= (identifier|'('array_value_assignament')')'.''search''('expression')'';'
+array_func_order_by_desc::= (identifier|'('array_value_assignament')')'.''orderByDesc''('')'';'
+array_func_order_by_asc::= (identifier|'('array_value_assignament')')'.''orderByAsc''('')'';'
+array_func_remove::= (identifier|'('array_value_assignament')')'.''remove''('expression')'';'
+array_func_add::= (identifier|'('array_value_assignament')')'.''add''('expression')'';'
+array_func_size::= (identifier|'('array_value_assignament')')'.''size''('')'';'
+array_func_duplicate::= (identifier|'('array_value_assignament')')'.''duplicate''('')'';'
+array_func_pop::= (identifier|'('array_value_assignament')')'.''pop''('')'';'
+array_func_reverse::= (identifier|'('array_value_assignament')')'.''reverse''('')'';'
+array_func_slicing::= (identifier|'('array_value_assignament')')'.''slicing''('numeric_expression','numeric_expression')'';'
+array_func_union::= (identifier|'('array_value_assignament')')'.''union''('array_value_assignament')'';'
+array_func_intersection::= (identifier|'('array_value_assignament')')'.''intersection''('array_value_assignament')'';'
+array_func_max::= (identifier|'('array_value_assignament')')'.''max''('')'';'
+array_func_min::= (identifier|'('array_value_assignament')')'.''min''('')'';'
+array_func_strain::= (identifier|'('array_value_assignament')')'.''strain''('arrow_function_statement')'';'
 </code><br>
 
 # BNF's Básicos
@@ -333,3 +353,63 @@ logical_expression ::= (("!")?  (relational_expression|"true" | "false")) | (("!
 |if_statement';'
 |incremental_decremental_operator_statement';'
 |invoke_function_statement';') statement)`
+
+# Funciones
+
+1. **POW**<br>
+![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_pow.png)<br>
+Descripción: Potenciar los valores del arreglo por un valor enviado como parámetro.
+2. **SUM**<br>
+![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_sum.png)<br>
+Descripción: Sumar cada valor del arreglo.
+3. **SUBTRACT**<br>
+![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_subtract.png)<br>
+Descripción: Restar cada valor del arreglo.
+4. **POLIFERATION**<br>
+![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_proliferation.png)<br>
+Descripción: Multiplicar los valores del arreglo por un valor antes dado.
+5. **SEARCH**<br>
+![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_search.png)<br>
+Descripción: Retorna un true si el valor está en el arreglo y si no está retornar un false, no importa si el valor se repite retorna true si encuentra por lo menos una coincidencia.
+6. **ORDER_BY_DESC**<br>
+![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_order_by_desc.png)<br>
+Descripción: Ordena el arreglo en orden descendente pero si el arreglo es de cadenas de texto  las ordena en orden del alfabeto descendente.
+7. **ORDER_BY_ASC**<br>
+![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_order_by_asc.png)<br>
+Descripción: Ordena el arreglo en orden ascendente pero si el arreglo es de cadenas de texto las ordena en orden del alfabeto ascendente.
+8. **REMOVE**<br>
+![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_remove.png)<br>
+Descripción: Elimina un valor del arreglo.
+9. **ADD**<br>
+![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_add.png)<br>
+Descripción: Añade un valor al arreglo.
+10. **SIZE**<br>
+![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_size.png)<br>
+Descripción: Devuelve el tamaño del arreglo.
+11. **DUPLICATE**<br>
+![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_duplicate.png)<br>
+Descripción: copia las características de un arreglo.
+12. **POP**<br>
+![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_pop.png)<br>
+Descripción: remueve y devuelve el valor en la posición 0 del array.
+13. **REVESE**<br>
+![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_reverse.png)<br>
+Descripción: da la vuelta a los valores del array.
+14. **SLICING**<br>
+![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_slicing.png)<br>
+Descripción: extraer copia de los valores de determinada sección del array.
+15. **UNION**<br>
+![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_union.png)<br>
+Descripción: une el array que llama a la función con el array enviado por parámetro sin repetir valores, todos los elementos del segundo array son agregados al final del primero.
+16. **INTERSECTION**<br>
+![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_intersection.png)<br>
+Descripción: une los elementos que se repiten del array 1 en el array 2 y desecha los demás en otro array.
+17. **MAX**<br>
+![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_max.png)<br>
+Descripción: Retorna el valor mayor del arreglo.
+18. **MIN**<br>
+![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_min.png)<br>
+Descripción: Retorna el valor menor del arreglo.
+18. **STRAIN**<br>
+![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_strain.png)<br>
+Descripción: Filtra los valores de un arreglo de acuerdo a una condición.
