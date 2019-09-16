@@ -357,52 +357,52 @@ logical_expression ::= (("!")?  (relational_expression|"true" | "false")) | (("!
 # Funciones
 
 1. **POW**<br>
-![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_pow.png)<br>
+![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_pow_1.png)<br>
 Descripción: Potenciar los valores del arreglo por un valor enviado como parámetro.
 2. **SUM**<br>
-![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_sum.png)<br>
+![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_sum_1.png)<br>
 Descripción: Sumar cada valor del arreglo.
 3. **SUBTRACT**<br>
-![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_subtract.png)<br>
+![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_subtract_1.png)<br>
 Descripción: Restar cada valor del arreglo.
 4. **POLIFERATION**<br>
-![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_proliferation.png)<br>
+![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_proliferation_1.png)<br>
 Descripción: Multiplicar los valores del arreglo por un valor antes dado.
 5. **SEARCH**<br>
 ![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_search.png)<br>
 Descripción: Retorna un true si el valor está en el arreglo y si no está retornar un false, no importa si el valor se repite retorna true si encuentra por lo menos una coincidencia.
 6. **ORDER_BY_DESC**<br>
-![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_order_by_desc.png)<br>
+![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_order_by_desc_1.png)<br>
 Descripción: Ordena el arreglo en orden descendente pero si el arreglo es de cadenas de texto  las ordena en orden del alfabeto descendente.
 7. **ORDER_BY_ASC**<br>
-![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_order_by_asc.png)<br>
+![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_order_by_asc_1.png)<br>
 Descripción: Ordena el arreglo en orden ascendente pero si el arreglo es de cadenas de texto las ordena en orden del alfabeto ascendente.
 8. **REMOVE**<br>
-![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_remove.png)<br>
+![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_remove_1.png)<br>
 Descripción: Elimina un valor del arreglo.
 9. **ADD**<br>
-![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_add.png)<br>
+![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_add_1.png)<br>
 Descripción: Añade un valor al arreglo.
 10. **SIZE**<br>
-![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_size.png)<br>
+![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_size_1.png)<br>
 Descripción: Devuelve el tamaño del arreglo.
 11. **DUPLICATE**<br>
-![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_duplicate.png)<br>
+![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_duplicate_1.png)<br>
 Descripción: copia las características de un arreglo.
 12. **POP**<br>
-![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_pop.png)<br>
+![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_pop_1.png)<br>
 Descripción: remueve y devuelve el valor en la posición 0 del array.
 13. **REVESE**<br>
-![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_reverse.png)<br>
+![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_reverse_1.png)<br>
 Descripción: da la vuelta a los valores del array.
 14. **SLICING**<br>
-![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_slicing.png)<br>
+![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_slicing_1.png)<br>
 Descripción: extraer copia de los valores de determinada sección del array.
 15. **UNION**<br>
-![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_union.png)<br>
+![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_union_1.png)<br>
 Descripción: une el array que llama a la función con el array enviado por parámetro sin repetir valores, todos los elementos del segundo array son agregados al final del primero.
 16. **INTERSECTION**<br>
-![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_intersection.png)<br>
+![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_intersection_1.png)<br>
 Descripción: une los elementos que se repiten del array 1 en el array 2 y desecha los demás en otro array.
 17. **MAX**<br>
 ![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_max_1.png)<br>
