@@ -405,11 +405,11 @@ Descripción: une el array que llama a la función con el array enviado por par�
 ![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_intersection.png)<br>
 Descripción: une los elementos que se repiten del array 1 en el array 2 y desecha los demás en otro array.
 17. **MAX**<br>
-![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_max.png)<br>
+![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_max_1.png)<br>
 Descripción: Retorna el valor mayor del arreglo.
 18. **MIN**<br>
-![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_min.png)<br>
+![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_min_1.png)<br>
 Descripción: Retorna el valor menor del arreglo.
 18. **STRAIN**<br>
-![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_strain.png)<br>
+![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_strain_1.png)<br>
 Descripción: Filtra los valores de un arreglo de acuerdo a una condición.
