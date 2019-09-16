@@ -222,14 +222,14 @@ logical_expression ::= (("!")?  (relational_expression|"true" | "false")) | (("!
 - Definición Formal<br>
 Σ={`ASCII`}, St={`=`, `;`}, Snt={`datatype`, `identifier`, `expression`, `array_value`, `invoke_function_statement`}
 - BNF Gráfico<br>
-![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/simple_assignment.png)
+![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/simple_assignment_1.png)
 - BNF<br>
 `simple_assignment::=datatype? identifier('=' (expression|array_value|invoke_function_statement))?';'`
 13. **Asignación de suma**<br>
 - Definición Formal<br>
 Σ={`ASCII`}, St={`+=`}, Snt={`identifier`, `numeric_expression`, `character_expression`, `string_complement`}
 - BNF Gráfico<br>
-![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/sum_assignment_1.png)
+![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/sum_assignment.png)
 - BNF<br>
 `sum_assignment::=identifier '+=' (numeric_expression |character_expression|string_complement)`
 14. **Otras Asignaciones**<br>
