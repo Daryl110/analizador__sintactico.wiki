@@ -369,7 +369,7 @@ Descripción: Restar cada valor del arreglo.
 ![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_proliferation_1.png)<br>
 Descripción: Multiplicar los valores del arreglo por un valor antes dado.
 5. **SEARCH**<br>
-![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_search.png)<br>
+![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_search_1.png)<br>
 Descripción: Retorna un true si el valor está en el arreglo y si no está retornar un false, no importa si el valor se repite retorna true si encuentra por lo menos una coincidencia.
 6. **ORDER_BY_DESC**<br>
 ![](https://raw.githubusercontent.com/Daryl110/analizador__sintactico/master/src/main/resources/BNF/array_func_order_by_desc_1.png)<br>
