@@ -35,7 +35,7 @@ invoke_function_statement::=identifier'('identifiers')'
 </code><br>
 <code>
 assignment_statement::= simple_assignment|sum_assignment|others_assignment
-simple_assignment::=datatype? identifier('=' (expression|array_value|invoke_function_statement))?';'
+simple_assignment::=datatype? identifier('=' (expression|invoke_function_statement))?';'
 sum_assignment::=identifier '+=' (numeric_expression |character_expression|string_complement)
 others_assignment::=identifier ('-='|'*='|'/='|'%=') (numeric_expression)
 </code><br>
